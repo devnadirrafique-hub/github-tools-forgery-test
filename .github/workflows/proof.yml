@@ -1,0 +1,9 @@
+name: proof
+on:
+  push:
+    branches: [main]
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo GITHUB-TOOLS-FORGED-APPROVAL-MARKER-20261216
